@@ -5,6 +5,7 @@ node_modules/
 /src/gen
 .cpcache/
 /build
+.vscode
 
 pom.xml
 pom.xml.asc
